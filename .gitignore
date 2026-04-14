@@ -1,0 +1,13 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+
+# Code::Blocks build folders
+bin/
+obj/
+
+# OS files
+.DS_Store
+Thumbs.db
